@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T23:35:53.029Z",
+  "updatedAt": "2026-12-06T23:43:54.148Z",
   "products": [
     {
       "id": "ed-e4r",
@@ -97,7 +97,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-05T23:35:43.238Z"
+      "lastCheckedAt": "2026-12-06T23:43:44.258Z"
     },
     {
       "id": "ed-hb3",
@@ -194,7 +194,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-05T23:35:48.209Z"
+      "lastCheckedAt": "2026-12-06T23:43:49.140Z"
     },
     {
       "id": "ed-s4r",
@@ -292,7 +292,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-05T23:35:38.375Z"
+      "lastCheckedAt": "2026-12-06T23:43:39.358Z"
     },
     {
       "id": "ed-svt4",
@@ -479,7 +479,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-05T23:35:23.202Z"
+      "lastCheckedAt": "2026-12-06T23:43:24.153Z"
     },
     {
       "id": "ed-v4r",
@@ -665,7 +665,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-05T23:35:33.502Z"
+      "lastCheckedAt": "2026-12-06T23:43:34.450Z"
     },
     {
       "id": "ed-vt4",
@@ -852,7 +852,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-05T23:35:28.283Z"
+      "lastCheckedAt": "2026-12-06T23:43:29.237Z"
     },
     {
       "id": "eu3-hr",
@@ -939,7 +939,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-05T23:34:53.178Z"
+      "lastCheckedAt": "2026-12-06T23:42:53.539Z"
     },
     {
       "id": "eu3-pwr",
@@ -1036,7 +1036,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-05T23:35:53.028Z"
+      "lastCheckedAt": "2026-12-06T23:43:54.146Z"
     },
     {
       "id": "eu3-str",
@@ -1155,7 +1155,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-05T23:34:58.213Z"
+      "lastCheckedAt": "2026-12-06T23:42:58.604Z"
     },
     {
       "id": "u3-abcv",
@@ -1252,7 +1252,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-05T23:35:18.109Z"
+      "lastCheckedAt": "2026-12-06T23:43:18.965Z"
     },
     {
       "id": "u3-clp",
@@ -1437,7 +1437,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-05T23:35:03.172Z"
+      "lastCheckedAt": "2026-12-06T23:43:03.660Z"
     },
     {
       "id": "u3-dash",
@@ -1554,7 +1554,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-05T23:35:13.252Z"
+      "lastCheckedAt": "2026-12-06T23:43:14.042Z"
     },
     {
       "id": "u3-psh",
@@ -1827,7 +1827,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-05T23:35:08.405Z"
+      "lastCheckedAt": "2026-12-06T23:43:09.111Z"
     },
     {
       "id": "u3-stdr",
@@ -2054,7 +2054,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-05T23:34:48.383Z"
+      "lastCheckedAt": "2026-12-06T23:42:48.682Z"
     },
     {
       "id": "u3c-std",
@@ -2207,7 +2207,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-05T23:34:43.309Z"
+      "lastCheckedAt": "2026-12-06T23:42:43.489Z"
     }
   ]
 }
