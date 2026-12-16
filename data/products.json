@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:33:46.549Z",
+  "updatedAt": "2026-12-16T08:15:09.742Z",
   "products": [
     {
       "id": "ed-e4r",
@@ -97,7 +97,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-15T13:33:37.141Z"
+      "lastCheckedAt": "2026-12-16T08:14:59.812Z"
     },
     {
       "id": "ed-hb3",
@@ -194,7 +194,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-15T13:33:41.860Z"
+      "lastCheckedAt": "2026-12-16T08:15:04.787Z"
     },
     {
       "id": "ed-s4r",
@@ -292,7 +292,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-15T13:33:32.421Z"
+      "lastCheckedAt": "2026-12-16T08:14:54.947Z"
     },
     {
       "id": "ed-svt4",
@@ -388,7 +388,7 @@
           "priceExTax": 17800,
           "openPrice": false,
           "jan": "4957180172491",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "ED-SVT4/8G3",
@@ -399,7 +399,7 @@
           "priceExTax": 19800,
           "openPrice": false,
           "jan": "4957180172538",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "ED-SVT4/8G5",
@@ -432,7 +432,7 @@
           "priceExTax": 26800,
           "openPrice": false,
           "jan": "4957180172552",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "ED-SVT4/16G5",
@@ -465,7 +465,7 @@
           "priceExTax": 35800,
           "openPrice": false,
           "jan": "4957180172569",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "ED-SVT4/32G5",
@@ -479,7 +479,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-15T13:33:17.689Z"
+      "lastCheckedAt": "2026-12-16T08:14:39.800Z"
     },
     {
       "id": "ed-v4r",
@@ -665,7 +665,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-15T13:33:27.676Z"
+      "lastCheckedAt": "2026-12-16T08:14:50.072Z"
     },
     {
       "id": "ed-vt4",
@@ -728,7 +728,7 @@
           "priceExTax": 10800,
           "openPrice": false,
           "jan": "4957180172613",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "ED-VT4/4G3",
@@ -739,7 +739,7 @@
           "priceExTax": 12800,
           "openPrice": false,
           "jan": "4957180172651",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "ED-VT4/4G5",
@@ -761,7 +761,7 @@
           "priceExTax": 15800,
           "openPrice": false,
           "jan": "4957180172620",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "ED-VT4/8G3",
@@ -772,7 +772,7 @@
           "priceExTax": 17800,
           "openPrice": false,
           "jan": "4957180172668",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "ED-VT4/8G5",
@@ -794,7 +794,7 @@
           "priceExTax": 20800,
           "openPrice": false,
           "jan": "4957180172637",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "ED-VT4/16G3",
@@ -805,7 +805,7 @@
           "priceExTax": 22800,
           "openPrice": false,
           "jan": "4957180172675",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "ED-VT4/16G5",
@@ -827,7 +827,7 @@
           "priceExTax": 27800,
           "openPrice": false,
           "jan": "4957180172644",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "ED-VT4/32G3",
@@ -838,7 +838,7 @@
           "priceExTax": 29800,
           "openPrice": false,
           "jan": "4957180172682",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "ED-VT4/32G5",
@@ -852,7 +852,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-15T13:33:22.620Z"
+      "lastCheckedAt": "2026-12-16T08:14:44.891Z"
     },
     {
       "id": "eu3-hr",
@@ -939,7 +939,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-15T13:32:49.303Z"
+      "lastCheckedAt": "2026-12-16T08:14:09.633Z"
     },
     {
       "id": "eu3-pwr",
@@ -1022,7 +1022,7 @@
           "priceExTax": null,
           "openPrice": true,
           "jan": "4957180146164",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "EU3-PW/64GR",
@@ -1036,7 +1036,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-15T13:33:46.548Z"
+      "lastCheckedAt": "2026-12-16T08:15:09.740Z"
     },
     {
       "id": "eu3-str",
@@ -1155,7 +1155,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-15T13:32:54.061Z"
+      "lastCheckedAt": "2026-12-16T08:14:14.455Z"
     },
     {
       "id": "u3-abcv",
@@ -1252,7 +1252,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-15T13:33:12.698Z"
+      "lastCheckedAt": "2026-12-16T08:14:34.731Z"
     },
     {
       "id": "u3-clp",
@@ -1324,7 +1324,7 @@
           "priceExTax": null,
           "openPrice": true,
           "jan": "4957180149240",
-          "status": "現行"
+          "status": "在庫限り"
         },
         {
           "sku": "U3-CLP16G/P",
@@ -1437,7 +1437,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-15T13:32:58.909Z"
+      "lastCheckedAt": "2026-12-16T08:14:19.702Z"
     },
     {
       "id": "u3-dash",
@@ -1496,7 +1496,7 @@
           "priceExTax": null,
           "openPrice": true,
           "jan": "4957180159461",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "U3-DASH32G/W",
@@ -1540,7 +1540,7 @@
           "priceExTax": null,
           "openPrice": true,
           "jan": "4957180159485",
-          "status": "在庫限り"
+          "status": "生産終了"
         },
         {
           "sku": "U3-DASH128G/W",
@@ -1551,10 +1551,10 @@
           "priceExTax": null,
           "openPrice": true,
           "jan": "4957180159515",
-          "status": "在庫限り"
+          "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-15T13:33:08.124Z"
+      "lastCheckedAt": "2026-12-16T08:14:29.834Z"
     },
     {
       "id": "u3-psh",
@@ -1827,7 +1827,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-15T13:33:03.511Z"
+      "lastCheckedAt": "2026-12-16T08:14:24.943Z"
     },
     {
       "id": "u3-stdr",
@@ -2054,7 +2054,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-15T13:32:44.584Z"
+      "lastCheckedAt": "2026-12-16T08:14:04.615Z"
     },
     {
       "id": "u3c-std",
@@ -2207,7 +2207,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-15T13:32:39.866Z"
+      "lastCheckedAt": "2026-12-16T08:13:59.481Z"
     }
   ]
 }
