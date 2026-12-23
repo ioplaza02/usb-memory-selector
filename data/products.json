@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:37:35.655Z",
+  "updatedAt": "2026-12-23T22:24:30.704Z",
   "products": [
     {
       "id": "ed-e4r",
@@ -97,7 +97,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:37:26.153Z"
+      "lastCheckedAt": "2026-12-23T22:24:20.522Z"
     },
     {
       "id": "ed-hb3",
@@ -194,7 +194,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:37:31.001Z"
+      "lastCheckedAt": "2026-12-23T22:24:25.885Z"
     },
     {
       "id": "ed-s4r",
@@ -292,7 +292,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:37:21.391Z"
+      "lastCheckedAt": "2026-12-23T22:24:15.557Z"
     },
     {
       "id": "ed-svt4",
@@ -479,7 +479,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:37:06.782Z"
+      "lastCheckedAt": "2026-12-23T22:24:00.116Z"
     },
     {
       "id": "ed-v4r",
@@ -665,7 +665,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:37:16.578Z"
+      "lastCheckedAt": "2026-12-23T22:24:10.573Z"
     },
     {
       "id": "ed-vt4",
@@ -852,7 +852,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:37:11.691Z"
+      "lastCheckedAt": "2026-12-23T22:24:05.464Z"
     },
     {
       "id": "eu3-hr",
@@ -939,7 +939,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:36:37.639Z"
+      "lastCheckedAt": "2026-12-23T22:23:29.870Z"
     },
     {
       "id": "eu3-pwr",
@@ -1036,7 +1036,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:37:35.655Z"
+      "lastCheckedAt": "2026-12-23T22:24:30.703Z"
     },
     {
       "id": "eu3-str",
@@ -1155,7 +1155,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:36:42.475Z"
+      "lastCheckedAt": "2026-12-23T22:23:34.826Z"
     },
     {
       "id": "u3-abcv",
@@ -1252,7 +1252,7 @@
           "status": "在庫限り"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:37:01.875Z"
+      "lastCheckedAt": "2026-12-23T22:23:54.920Z"
     },
     {
       "id": "u3-clp",
@@ -1335,7 +1335,7 @@
           "priceExTax": null,
           "openPrice": true,
           "jan": "4957180149226",
-          "status": "現行"
+          "status": "在庫限り"
         },
         {
           "sku": "U3-CLP16G/V",
@@ -1346,7 +1346,7 @@
           "priceExTax": null,
           "openPrice": true,
           "jan": "4957180149219",
-          "status": "現行"
+          "status": "在庫限り"
         },
         {
           "sku": "U3-CLP32G/B",
@@ -1437,7 +1437,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:36:47.379Z"
+      "lastCheckedAt": "2026-12-23T22:23:39.828Z"
     },
     {
       "id": "u3-dash",
@@ -1554,7 +1554,7 @@
           "status": "生産終了"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:36:57.160Z"
+      "lastCheckedAt": "2026-12-23T22:23:50.074Z"
     },
     {
       "id": "u3-psh",
@@ -1827,7 +1827,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:36:52.433Z"
+      "lastCheckedAt": "2026-12-23T22:23:45.156Z"
     },
     {
       "id": "u3-stdr",
@@ -2054,7 +2054,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:36:32.880Z"
+      "lastCheckedAt": "2026-12-23T22:23:25.126Z"
     },
     {
       "id": "u3c-std",
@@ -2207,7 +2207,7 @@
           "status": "現行"
         }
       ],
-      "lastCheckedAt": "2026-12-22T22:36:27.879Z"
+      "lastCheckedAt": "2026-12-23T22:23:19.713Z"
     }
   ]
 }
